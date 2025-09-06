@@ -1,0 +1,20 @@
+{
+    "name": "agentic-sales-assistant",
+    "version": "1.0.0",
+    "description": "Hackathon-winning multi-agent sales assistant with Vite",
+    "scripts": {
+      "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+      "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+      "backend": "cd backend && npm run dev",
+      "frontend": "cd frontend && npm run dev",
+      "build": "cd frontend && npm run build",
+      "test": "cd backend && npm run test",
+      "docker:up": "docker-compose up --build",
+      "docker:down": "docker-compose down",
+      "preview": "cd frontend && npm run preview"
+    },
+    "devDependencies": {
+      "concurrently": "^8.2.2"
+    }
+  }
+  
